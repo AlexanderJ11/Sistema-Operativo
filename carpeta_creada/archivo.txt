@@ -1,0 +1,3 @@
+Hola, este es un archivo de prueba.
+Simulacion de sistema de gestion de archivos.
+Este grupo es de Jordi Abendano, Mayra Aguilar, Abigail Cevallos, Adrian Encalada.
